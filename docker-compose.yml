@@ -1,0 +1,9 @@
+services:
+  web:
+    image: nginx:stable-alpine3.24-perl
+    ports:
+      - "${WEB_PORT:-8080}:80"
+    volumes:
+      - ./nginx.conf:/etc/nginx/nginx.conf:ro
+      - .:/var/www/ahmbilgili.github.io:ro
+    restart: unless-stopped
