@@ -1,7 +1,7 @@
 var theme_switch = document.getElementById("switchCheckDefault");
 
 var background_elements = [".accordion-body", ".accordion-button", ".card-body"]
-var text_elements = ["h1", "h2", "h5", "#name-span", "#navbar-small-span", "p", "hr"]
+var text_elements = ["h1", "h2", "h5", "#name-span", "#navbar-small-span", "p", "li", "hr"]
 
 function change_theme()
 {
