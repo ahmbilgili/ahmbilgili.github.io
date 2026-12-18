@@ -7,11 +7,11 @@ function change_theme()
 {
     if (localStorage.getItem("themeOption")) {
         if (localStorage.getItem("themeOption") == 'dark') {
-            document.body.style.backgroundColor = '#000000';
-            document.querySelectorAll(".btn-primary").forEach(selected_element => selected_element.style.backgroundColor = '#000000')
-            document.querySelectorAll(".alert-primary").forEach(selected_element => selected_element.style.backgroundColor = '#000000')
+            document.body.style.backgroundColor = '#1F1812';
+            document.querySelectorAll(".btn-primary").forEach(selected_element => selected_element.style.backgroundColor = '#1F1812')
+            document.querySelectorAll(".alert-primary").forEach(selected_element => selected_element.style.backgroundColor = '#1F1812')
             background_elements.forEach(element => {
-                document.querySelectorAll(element).forEach(selected_element => selected_element.style.backgroundColor = '#000000');
+                document.querySelectorAll(element).forEach(selected_element => selected_element.style.backgroundColor = '#1F1812');
             })
             text_elements.forEach(element => {
                 document.querySelectorAll(element).forEach(selected_element => selected_element.style.color = "#FFFFFF")
@@ -19,11 +19,11 @@ function change_theme()
             theme_switch.checked = true
         }
         else {
-            document.body.style.backgroundColor = '#FFFFFF'
+            document.body.style.backgroundColor = '#FAF6F0'
             document.querySelectorAll(".btn-primary").forEach(selected_element => selected_element.style.backgroundColor = '')
             document.querySelectorAll(".alert-primary").forEach(selected_element => selected_element.style.backgroundColor = '')
             background_elements.forEach(element => {
-                document.querySelectorAll(element).forEach(selected_element => selected_element.style.backgroundColor = '#FFFFFF');
+                document.querySelectorAll(element).forEach(selected_element => selected_element.style.backgroundColor = '#FAF6F0');
             })
             text_elements.forEach(element => {
                 document.querySelectorAll(element).forEach(selected_element => selected_element.style.color = "#000000")

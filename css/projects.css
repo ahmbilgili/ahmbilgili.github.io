@@ -1,18 +1,19 @@
 #accordion-personal-projects {
-    margin-top: 20px;
+    margin-top: 1.5rem;
 }
 
 #group-projects-header {
-    margin-top: 30px;
+    margin-top: 2.5rem;
+    margin-bottom: 1rem;
     text-align: center;
 }
 
 #accordion-group-projects {
-    margin-top: 20px;
+    margin-top: 1rem;
 }
 
 .accordion {
-    width: 70%;
+    width: min(760px, 92%);
     margin-left: auto;
     margin-right: auto;
 }

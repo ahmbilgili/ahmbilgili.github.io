@@ -1,0 +1,101 @@
+/* Site theme: indigo accent, blue links */
+
+:root {
+    --accent: #1C08F3;
+    --accent-dark: #1205B8;
+    --accent-soft: rgba(28, 8, 243, 0.25);
+    --text: #1f2937;
+    --muted: #6b7280;
+    --border: #e5e7eb;
+    --link: #3085E7;         /* body links */
+    --link-hover: #2670C4;   /* darker tint of the body link colour for hover */
+    --nav-link: #1C08F3;     /* navbar links and Theme label */
+    --nav-link-hover: #1205B8;
+
+    /* Bootstrap reads its own link variables for nav links and the theme label */
+    --bs-link-color: var(--link);
+    --bs-link-hover-color: var(--link-hover);
+}
+
+body {
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    color: var(--text);
+}
+
+a {
+    color: var(--link);
+}
+
+h1 {
+    font-size: 2rem;
+    font-weight: 600;
+    letter-spacing: -0.01em;
+    color: var(--text);
+}
+
+/* Buttons (mobile menu open/close) */
+.btn-primary {
+    --bs-btn-bg: var(--accent);
+    --bs-btn-border-color: var(--accent);
+    --bs-btn-hover-bg: var(--accent-dark);
+    --bs-btn-hover-border-color: var(--accent-dark);
+    --bs-btn-active-bg: var(--accent-dark);
+    --bs-btn-active-border-color: var(--accent-dark);
+    --bs-btn-disabled-bg: var(--accent);
+    --bs-btn-disabled-border-color: var(--accent);
+    --bs-btn-focus-shadow-rgb: 28, 8, 243;
+}
+
+/* Nav pills: active item */
+.nav-pills {
+    --bs-nav-pills-link-active-bg: var(--accent);
+    --bs-nav-link-color: var(--nav-link);
+    --bs-nav-link-hover-color: var(--nav-link-hover);
+}
+
+/* Theme switch */
+.form-check-input:checked {
+    background-color: var(--nav-link);
+    border-color: var(--nav-link);
+}
+
+.form-check-input:focus {
+    border-color: #8a80f7;
+    box-shadow: 0 0 0 0.25rem var(--accent-soft);
+}
+
+/* Accordion: flat cards with an accent underline when open */
+.accordion {
+    --bs-accordion-border-color: var(--border);
+    --bs-accordion-border-radius: 0.5rem;
+    --bs-accordion-inner-border-radius: 0.5rem;
+    --bs-accordion-active-bg: #FAF6F0;
+    --bs-accordion-active-color: var(--text);
+    --bs-accordion-btn-focus-box-shadow: none;
+    --bs-accordion-btn-padding-x: 1.25rem;
+    --bs-accordion-btn-padding-y: 1rem;
+    --bs-accordion-body-padding-x: 1.25rem;
+    --bs-accordion-body-padding-y: 1rem;
+    --bs-accordion-btn-icon: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%231C08F3' stroke-linecap='round' stroke-linejoin='round' stroke-width='2'%3e%3cpath d='M2 5l6 6 6-6'/%3e%3c/svg%3e");
+    --bs-accordion-btn-active-icon: var(--bs-accordion-btn-icon);
+}
+
+.accordion-item {
+    border: 1px solid var(--border);
+    border-radius: 0.5rem;
+    overflow: hidden;
+    margin-bottom: 0.75rem;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
+}
+
+.accordion-button {
+    font-weight: 600;
+}
+
+.accordion-button:not(.collapsed) {
+    box-shadow: inset 0 -2px 0 var(--accent);
+}
+
+.accordion-body {
+    line-height: 1.6;
+}
