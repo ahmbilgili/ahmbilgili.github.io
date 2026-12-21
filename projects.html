@@ -4,6 +4,8 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Projects</title>
+    <!-- Set before the styles load so dark mode does not flash light colours -->
+    <script>if (localStorage.getItem("themeOption") == "dark") document.documentElement.setAttribute("data-theme", "dark");</script>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
     <link rel="stylesheet" href="css/header.css">
     <link rel="stylesheet" href="css/theme.css">
@@ -79,9 +81,11 @@
             <div id="collapseOne" class="accordion-collapse collapse show">
                 <div class="accordion-body">
                     <ul>
-                        <li>A project that consists of multiple <strong>Python</strong> scripts which utilizes usage of <strong>SOAP</strong> web services offered by IETT (Istanbul Electricity, Tram and Tunnel Establishments)</li>
-                        <li>Currently working on implementing more features</li>
-                        <li>You can check it out via <a href="https://iettapi.com">iettapi.com</a></li>
+                        <li>Python project that uses public IETT (Istanbul Public Transportation Department) services to display various information about public transportation vehicles such as active announcements, highly used bus lines, archive information and departure hours </li>
+                        <li>Integrated IETT’s public SOAP APIs into the Python backend and wrote unit tests </li>
+                        <li>Used MariaDB (SQL) and Redis (NoSQL) for data storage </li>
+                        <li>Deployed the application to AWS </li>
+                        <li>Available on <a href="https://iettapi.com">iettapi.com</a></li>
                     </ul>
                     <a href="https://github.com/MrAz18485/IETT_API_Tools">Project Link</a>
                 </div>

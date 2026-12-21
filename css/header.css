@@ -52,5 +52,5 @@
 
 .form-check-label {
     font-size: auto;
-    color: #1C08F3;
+    color: var(--nav-link);
 }

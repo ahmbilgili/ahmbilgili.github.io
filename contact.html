@@ -4,6 +4,8 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Contact</title>
+    <!-- Set before the styles load so dark mode does not flash light colours -->
+    <script>if (localStorage.getItem("themeOption") == "dark") document.documentElement.setAttribute("data-theme", "dark");</script>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
     <link rel="stylesheet" href="css/header.css">
     <link rel="stylesheet" href="css/theme.css">
@@ -71,30 +73,27 @@
     </div>
     <div id="contact-info">
         <div id="card-div">
-            <div class="card" style="width: 15rem;">
-                <div id="img-div" width="238" height="238">
-                    <a href="https://github.com/ahmbilgili"><img src="assets/icons/github_logo.png" class="card-img-top" alt="github-logo" width="238" height="238"></a>
-                </div>
+            <a class="card contact-card" href="https://github.com/ahmbilgili">
                 <div class="card-body">
-                    <h5 class="card-title">Github</h5>
+                    <img src="assets/icons/github_logo.png" class="contact-icon" alt="">
+                    <h2 class="contact-name">GitHub</h2>
+                    <span class="contact-handle">ahmbilgili</span>
                 </div>
-            </div>
-            <div class="card" style="width: 15rem">
-                <div id="img-div" width="238" height="238">
-                    <a href="https://www.linkedin.com/in/ahmet-bilgili-04a172289"><img src="assets/icons/linkedin_logo.png" class="card-img-top" alt="linkedin-logo" width="238" height="238"></a>
-                </div>
+            </a>
+            <a class="card contact-card" href="https://www.linkedin.com/in/ahmet-bilgili-04a172289">
                 <div class="card-body">
-                    <h5 class="card-title">Linkedin</h5>
+                    <img src="assets/icons/linkedin_logo.png" class="contact-icon" alt="">
+                    <h2 class="contact-name">LinkedIn</h2>
+                    <span class="contact-handle">Ahmet Bilgili</span>
                 </div>
-            </div>
-            <div class="card" style="width: 15rem">
-                <div id="img-div" width="238" height="238">
-                    <a class="mailto" href="mailto:ahm.bilgili@gmail.com" style="vertical-align: bottom;"><img src="assets/icons/gmail_logo.png" class="card-img-top" alt="gmail-logo" width="238" height="208"></a>
-                </div>
+            </a>
+            <a class="card contact-card" href="mailto:ahm.bilgili@gmail.com">
                 <div class="card-body">
-                    <h5 class="card-title">Send email</h5>
+                    <img src="assets/icons/gmail_logo.png" class="contact-icon" alt="">
+                    <h2 class="contact-name">Email</h2>
+                    <span class="contact-handle">ahm.bilgili@gmail.com</span>
                 </div>
-            </div>
+            </a>
         </div>
     </div>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>

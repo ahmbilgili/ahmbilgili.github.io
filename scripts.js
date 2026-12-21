@@ -7,6 +7,7 @@ function change_theme()
 {
     if (localStorage.getItem("themeOption")) {
         if (localStorage.getItem("themeOption") == 'dark') {
+            document.documentElement.setAttribute('data-theme', 'dark');
             document.body.style.backgroundColor = '#1F1812';
             document.querySelectorAll(".btn-primary").forEach(selected_element => selected_element.style.backgroundColor = '#1F1812')
             document.querySelectorAll(".alert-primary").forEach(selected_element => selected_element.style.backgroundColor = '#1F1812')
@@ -19,6 +20,7 @@ function change_theme()
             theme_switch.checked = true
         }
         else {
+            document.documentElement.removeAttribute('data-theme');
             document.body.style.backgroundColor = '#FAF6F0'
             document.querySelectorAll(".btn-primary").forEach(selected_element => selected_element.style.backgroundColor = '')
             document.querySelectorAll(".alert-primary").forEach(selected_element => selected_element.style.backgroundColor = '')

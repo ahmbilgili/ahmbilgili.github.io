@@ -1,4 +1,4 @@
-/* Site theme: indigo accent, blue links */
+/* Site theme: indigo accent and blue links, orange for both in dark mode */
 
 :root {
     --accent: #1C08F3;
@@ -11,10 +11,27 @@
     --link-hover: #2670C4;   /* darker tint of the body link colour for hover */
     --nav-link: #1C08F3;     /* navbar links and Theme label */
     --nav-link-hover: #1205B8;
+    --focus-border: #8a80f7;
 
     /* Bootstrap reads its own link variables for nav links and the theme label */
     --bs-link-color: var(--link);
     --bs-link-hover-color: var(--link-hover);
+}
+
+/* Dark mode: scripts.js sets data-theme on <html> */
+:root[data-theme="dark"] {
+    --accent: #FF9D4D;
+    --accent-dark: #FFB87A;  /* hover goes lighter on the dark background */
+    --accent-soft: rgba(255, 157, 77, 0.25);
+    --link: #FF9D4D;
+    --link-hover: #FFB87A;
+    --nav-link: #FF9D4D;
+    --nav-link-hover: #FFB87A;
+    --focus-border: #FFB87A;
+    --muted: #B8A99A;
+    --border: #4A3C30;
+    --bs-border-color: var(--border);              /* navbar line */
+    --bs-border-color-translucent: var(--border);  /* Bootstrap cards */
 }
 
 body {
@@ -46,6 +63,10 @@ h1 {
     --bs-btn-focus-shadow-rgb: 28, 8, 243;
 }
 
+:root[data-theme="dark"] .btn-primary {
+    --bs-btn-focus-shadow-rgb: 255, 157, 77;
+}
+
 /* Nav pills: active item */
 .nav-pills {
     --bs-nav-pills-link-active-bg: var(--accent);
@@ -60,7 +81,7 @@ h1 {
 }
 
 .form-check-input:focus {
-    border-color: #8a80f7;
+    border-color: var(--focus-border);
     box-shadow: 0 0 0 0.25rem var(--accent-soft);
 }
 
@@ -78,6 +99,11 @@ h1 {
     --bs-accordion-body-padding-y: 1rem;
     --bs-accordion-btn-icon: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%231C08F3' stroke-linecap='round' stroke-linejoin='round' stroke-width='2'%3e%3cpath d='M2 5l6 6 6-6'/%3e%3c/svg%3e");
     --bs-accordion-btn-active-icon: var(--bs-accordion-btn-icon);
+}
+
+/* The arrow colour is baked into the SVG, so dark mode needs its own copy */
+:root[data-theme="dark"] .accordion {
+    --bs-accordion-btn-icon: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%23FF9D4D' stroke-linecap='round' stroke-linejoin='round' stroke-width='2'%3e%3cpath d='M2 5l6 6 6-6'/%3e%3c/svg%3e");
 }
 
 .accordion-item {
